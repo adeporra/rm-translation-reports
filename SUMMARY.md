@@ -1,6 +1,6 @@
 # Translation Jobs Report — PROD Author
 
-*3 day(s): 2026-11-28, 2026-11-29, 2026-12-01*
+*4 day(s): 2026-11-28, 2026-11-29, 2026-12-01, 2026-12-02*
 
 [**View full dashboard →**](https://adeporra.github.io/rm-translation-reports/)
 
@@ -8,17 +8,17 @@
 
 | Metric | Value |
 |--------|-------|
-| **Total Jobs** | 322 |
-| **Approved** | 316 |
+| **Total Jobs** | 444 |
+| **Approved** | 438 |
 | **Errors** | 0 |
 | **Stuck** | 3 |
 | **Unknown** | 3 |
 | **Retried & Recovered** | 7 |
-| **Avg Duration** | 14.4s |
+| **Avg Duration** | 12.6s |
 | **Min / Max** | 1.7s / 3m 7.3s |
-| **API Requests** | 1,720 |
-| **Total Tokens** | 4,325,879 |
-| **Prompt / Completion** | 3,296,184 / 1,029,695 |
+| **API Requests** | 2,509 |
+| **Total Tokens** | 6,127,172 |
+| **Prompt / Completion** | 4,708,313 / 1,418,859 |
 
 ## Per-day breakdown
 
@@ -26,7 +26,8 @@
 |------|------|---------|--------|-------|--------|---------|-------------|
 | 2026-11-28 | 54 | 54 | 0 | 0 | 0 | 0 | 916,338 |
 | 2026-11-29 | 30 | 30 | 0 | 0 | 0 | 0 | 413,052 |
-| 2026-12-01 | 238 | 232 | 0 | 3 | 3 | 7 | 2,996,489 |
+| 2026-12-01 | 237 | 232 | 0 | 3 | 2 | 7 | 2,949,029 |
+| 2026-12-02 | 123 | 122 | 0 | 0 | 1 | 0 | 1,848,753 |
 
 ## Retry detection
 
@@ -44,15 +45,15 @@
 
 | Category | Total |
 |----------|-------|
-| ReplicationSquadListener | 501,539 |
-| ReplicationNewsAssemblyListener | 134,576 |
-| Language copy not found | 58,182 |
-| Error executing workflow | 22,831 |
-| TranslateHrefAttributes | 14,448 |
-| ResourceUtils commit | 8,146 |
-| LockUtil contention | 4,532 |
-| ThumbnailServlet | 371 |
-| TicketAssemblyTranslationServiceImpl | 196 |
-| TranslationCleanupJobConsumer | 146 |
+| ReplicationSquadListener | 696,249 |
+| ReplicationNewsAssemblyListener | 240,118 |
+| Language copy not found | 86,829 |
+| Error executing workflow | 23,725 |
+| TranslateHrefAttributes | 22,453 |
+| ResourceUtils commit | 17,478 |
+| LockUtil contention | 7,358 |
+| ThumbnailServlet | 500 |
+| TicketAssemblyTranslationServiceImpl | 306 |
+| TranslationCleanupJobConsumer | 170 |
 
-*Generated 2026-12-02 01:20*
+*Generated 2026-12-03 06:21*
