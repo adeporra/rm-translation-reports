@@ -1,6 +1,6 @@
 # Translation Jobs Report — PROD Author
 
-*5 day(s): 2026-11-28, 2026-11-29, 2026-12-01, 2026-12-02, 2026-12-03*
+*6 day(s): 2026-11-28, 2026-11-29, 2026-12-01, 2026-12-02, 2026-12-03, 2026-12-04*
 
 [**View full dashboard →**](https://adeporra.github.io/rm-translation-reports/)
 
@@ -8,17 +8,17 @@
 
 | Metric | Value |
 |--------|-------|
-| **Total Jobs** | 461 |
-| **Approved** | 455 |
+| **Total Jobs** | 496 |
+| **Approved** | 490 |
 | **Errors** | 0 |
 | **Stuck** | 3 |
 | **Unknown** | 3 |
 | **Retried & Recovered** | 7 |
-| **Avg Duration** | 12.7s |
+| **Avg Duration** | 12.1s |
 | **Min / Max** | 1.7s / 3m 7.3s |
-| **API Requests** | 2,602 |
-| **Total Tokens** | 6,283,412 |
-| **Prompt / Completion** | 4,849,112 / 1,434,300 |
+| **API Requests** | 2,778 |
+| **Total Tokens** | 6,585,861 |
+| **Prompt / Completion** | 5,117,433 / 1,468,428 |
 
 ## Per-day breakdown
 
@@ -29,6 +29,7 @@
 | 2026-12-01 | 237 | 232 | 0 | 3 | 2 | 7 | 2,949,029 |
 | 2026-12-02 | 123 | 122 | 0 | 0 | 1 | 0 | 1,848,753 |
 | 2026-12-03 | 17 | 17 | 0 | 0 | 0 | 0 | 156,240 |
+| 2026-12-04 | 35 | 35 | 0 | 0 | 0 | 0 | 302,449 |
 
 ## Retry detection
 
@@ -46,15 +47,15 @@
 
 | Category | Total |
 |----------|-------|
-| ReplicationSquadListener | 903,202 |
-| ReplicationNewsAssemblyListener | 392,944 |
-| Language copy not found | 132,473 |
-| TranslateHrefAttributes | 27,365 |
-| Error executing workflow | 24,966 |
-| ResourceUtils commit | 24,120 |
-| LockUtil contention | 9,388 |
-| ThumbnailServlet | 590 |
-| TicketAssemblyTranslationServiceImpl | 418 |
-| TranslationCleanupJobConsumer | 290 |
+| ReplicationSquadListener | 1,067,216 |
+| ReplicationNewsAssemblyListener | 523,994 |
+| Language copy not found | 149,780 |
+| TranslateHrefAttributes | 29,966 |
+| ResourceUtils commit | 25,984 |
+| Error executing workflow | 25,912 |
+| LockUtil contention | 10,555 |
+| ThumbnailServlet | 710 |
+| TicketAssemblyTranslationServiceImpl | 482 |
+| TranslationCleanupJobConsumer | 416 |
 
-*Generated 2026-12-04 14:22*
+*Generated 2026-12-05 15:15*
