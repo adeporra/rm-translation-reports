@@ -1,6 +1,6 @@
 # Translation Jobs Report — PROD Author
 
-*2 day(s): 2026-12-05, 2026-12-06*
+*3 day(s): 2026-12-05, 2026-12-06, 2026-12-07*
 
 [**View full dashboard →**](https://adeporra.github.io/rm-translation-reports/)
 
@@ -8,17 +8,17 @@
 
 | Metric | Value |
 |--------|-------|
-| **Total Jobs** | 85 |
-| **Approved** | 83 |
+| **Total Jobs** | 126 |
+| **Approved** | 123 |
 | **Errors** | 0 |
 | **Stuck** | 1 |
-| **Unknown** | 1 |
+| **Unknown** | 2 |
 | **Retried & Recovered** | 0 |
-| **Avg Duration** | 12.1s |
+| **Avg Duration** | 10.3s |
 | **Min / Max** | 2.0s / 3m 7.6s |
-| **API Requests** | 560 |
-| **Total Tokens** | 1,254,484 |
-| **Prompt / Completion** | 994,877 / 259,607 |
+| **API Requests** | 790 |
+| **Total Tokens** | 1,708,744 |
+| **Prompt / Completion** | 1,370,960 / 337,784 |
 
 ## Per-day breakdown
 
@@ -26,20 +26,21 @@
 |------|------|---------|--------|-------|--------|---------|-------------|
 | 2026-12-05 | 12 | 11 | 0 | 1 | 0 | 0 | 30,439 |
 | 2026-12-06 | 73 | 72 | 0 | 0 | 1 | 0 | 1,224,045 |
+| 2026-12-07 | 41 | 40 | 0 | 0 | 1 | 0 | 454,260 |
 
 ## Top error categories
 
 | Category | Total |
 |----------|-------|
-| ReplicationSquadListener | 345,055 |
-| ReplicationNewsAssemblyListener | 102,004 |
-| Language copy not found | 57,831 |
-| ResourceUtils commit | 7,756 |
-| TranslateHrefAttributes | 7,473 |
-| LockUtil contention | 2,997 |
-| Error executing workflow | 1,787 |
-| TicketAssemblyTranslationServiceImpl | 170 |
-| TranslationCleanupJobConsumer | 122 |
-| ThumbnailServlet | 100 |
+| ReplicationSquadListener | 519,654 |
+| ReplicationNewsAssemblyListener | 115,324 |
+| Language copy not found | 101,625 |
+| TranslateHrefAttributes | 11,951 |
+| ResourceUtils commit | 11,944 |
+| LockUtil contention | 4,591 |
+| Error executing workflow | 3,346 |
+| TicketAssemblyTranslationServiceImpl | 294 |
+| ThumbnailServlet | 170 |
+| TranslationCleanupJobConsumer | 136 |
 
-*Generated 2026-12-07 18:34*
+*Generated 2026-12-08 17:44*
