@@ -74,6 +74,22 @@
       "LockUtil contention": 2921,
       "TranslateHrefAttributes": 8830,
       "Error executing workflow": 22592
+    },
+    "2026-12-10": {
+      "Language copy not found": 47134,
+      "Content LC unknown state": 78,
+      "Failed to start translation": 1,
+      "Error processing Translation project": 15,
+      "TranslationCleanupJobConsumer": 144,
+      "ThumbnailServlet": 210,
+      "TicketAssemblyTranslationServiceImpl": 64,
+      "GCCScriptProcessor": 110,
+      "ReplicationSquadListener": 171833,
+      "ReplicationNewsAssemblyListener": 141489,
+      "ResourceUtils commit": 2154,
+      "LockUtil contention": 4005,
+      "TranslateHrefAttributes": 12387,
+      "Error executing workflow": 22466
     }
   },
   "tokens": {
@@ -116,6 +132,14 @@
       "expires": 0,
       "errors": 0,
       "token_size": 0
+    },
+    "2026-12-10": {
+      "total": 1360,
+      "init": 0,
+      "obtained": 0,
+      "expires": 0,
+      "errors": 0,
+      "token_size": 0
     }
   },
   "noise": {
@@ -143,6 +167,11 @@
       "PublishLiveSummaryTranslateStep": 158351,
       "El idioma del CF no es en-us": 282647,
       "ReplicationCamerasListener": 187395
+    },
+    "2026-12-10": {
+      "PublishLiveSummaryTranslateStep": 161689,
+      "El idioma del CF no es en-us": 263822,
+      "ReplicationCamerasListener": 161719
     }
   }
 }
