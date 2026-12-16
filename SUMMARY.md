@@ -32,15 +32,15 @@
 
 | Category | Total |
 |----------|-------|
-| ReplicationSquadListener | 418,133 |
-| ReplicationNewsAssemblyListener | 344,840 |
-| Language copy not found | 184,862 |
-| TranslateHrefAttributes | 38,574 |
-| ResourceUtils commit | 10,996 |
-| LockUtil contention | 10,933 |
-| Error executing workflow | 9,530 |
-| ThumbnailServlet | 941 |
-| TicketAssemblyTranslationServiceImpl | 368 |
-| GCCScriptProcessor | 273 |
+| ReplicationSquadListener | 457,889 |
+| ReplicationNewsAssemblyListener | 384,504 |
+| Language copy not found | 185,177 |
+| TranslateHrefAttributes | 39,873 |
+| ResourceUtils commit | 12,542 |
+| LockUtil contention | 11,447 |
+| Error executing workflow | 9,635 |
+| ThumbnailServlet | 1,023 |
+| TicketAssemblyTranslationServiceImpl | 387 |
+| GCCScriptProcessor | 313 |
 
-*Generated 2026-12-16 01:57*
+*Generated 2026-12-16 16:45*
